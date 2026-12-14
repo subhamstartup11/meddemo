@@ -1,0 +1,1 @@
+logo.png, proprietor.jpg, gallery-1.jpg to gallery-5.jpg (any missing one is simply hidden)
